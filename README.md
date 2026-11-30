@@ -132,6 +132,8 @@ This list is intended for **compliance officers**, **risk managers**, **auditors
 
 ### Content
 
+- [ISO 27001 Risk Assessment Template](https://standardsunlimited.com/iso-27001-risk-assessment-template/) - Free Excel risk register with acceptance criteria, 5x5 matrix and Annex A mapping.
+- [ISO 27001:2022 Mandatory Documents and Records](https://standardsunlimited.com/iso-27001-mandatory-documents/) - Clause-by-clause list of required documented information and the Annex A controls that call for documentation.
 - [ISO27001.zip](https://www.iso27001.zip/) - Implementation guide for ISO 27001.
 - [MITRE ATT&CK](https://attack.mitre.org/) - Open framework for understanding adversarial tactics and techniques.
 - [SOC2 FYI](https://www.soc2.fyi/) - Guide comparing available solution for SOC2.
