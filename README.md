@@ -115,6 +115,7 @@ This list is intended for **compliance officers**, **risk managers**, **auditors
 ### Risk & compliance management
 
 - [GRR Rapid Response](https://github.com/google/grr) - Open-source incident response framework by Google. ![Open Source](https://img.shields.io/badge/-Open%20Source-1a2029?logo=opensourceinitiative&logoColor=white&labelColor=00dc82)
+- [DORA QA](https://github.com/DORA-QA/dora-register-quality-analyst) - Offline validator for the EU DORA register of information (xBRL-CSV): EBA validation rules, closed lists, expert checks and plain-language fixing advice. ![Open Source](https://img.shields.io/badge/-Open%20Source-1a2029?logo=opensourceinitiative&logoColor=white&labelColor=00dc82)
 
 ### Security assessment
 
