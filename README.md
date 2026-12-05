@@ -81,6 +81,7 @@ This list is intended for **compliance officers**, **risk managers**, **auditors
 - [Fortinet](https://www.fortinet.com/) - Security compliance automation platform.
 - [HIPAA One](https://www.hipaaone.com/) - HIPAA compliance for healthcare businesses.
 - [Oneleet](https://oneleet.com/) - End-to-end security compliance automation for SOC 2, ISO 27001, and more.
+- [PolicyCortex](https://policycortex.com/) - Continuous compliance, RMF authorization, and cloud governance automation for NIST SP 800-53, NIST SP 800-171, CMMC, FedRAMP 20x, SOC 2, OSCAL 1.1.2, and eMASS.
 - [Probo](https://github.com/getprobo/probo) - Compliance automation platform for SOC 2, ISO 27001 & more. ![Open Source](https://img.shields.io/badge/-Open%20Source-1a2029?logo=opensourceinitiative&logoColor=white&labelColor=00dc82)
 - [Secureframe](https://secureframe.com/) - Automated security compliance for SOC 2, ISO 27001, HIPAA.
 - [Sprinto](https://sprinto.com/) - Compliance automation for SOC 2, ISO 27001.
