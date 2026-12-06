@@ -78,6 +78,7 @@ This list is intended for **compliance officers**, **risk managers**, **auditors
 ### Compliance automation
 
 - [Drata](https://drata.com/) - Security compliance automation for SOC 2, ISO 27001, PCI DSS.
+- [Estreat](https://estreat.ng/) - Compliance platform for Nigeria's NDPA 2023 and NDPC GAID 2025 (RoPA, DPIA, DSAR, 72-hour breach tracking, and Schedule 2 CAR preparation for licensed DPCO review).
 - [Fortinet](https://www.fortinet.com/) - Security compliance automation platform.
 - [HIPAA One](https://www.hipaaone.com/) - HIPAA compliance for healthcare businesses.
 - [Oneleet](https://oneleet.com/) - End-to-end security compliance automation for SOC 2, ISO 27001, and more.
