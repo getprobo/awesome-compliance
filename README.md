@@ -88,6 +88,7 @@ This list is intended for **compliance officers**, **risk managers**, **auditors
 - [Thoropass](https://www.thoropass.com/) - Compliance automation and audit management.
 - [Tugboat Logic](https://tugboatlogic.com/) - Security assurance platform for SOC 2, ISO 27001.
 - [Vanta](https://www.vanta.com/) - Automated security monitoring and SOC 2, ISO 27001, HIPAA compliance.
+- [ShipReady Metrics](https://shipreadymetrics.com/) - Engineering GRC platform that scores repositories for leaked secrets, vulnerabilities, and audit evidence.
 
 ### ESG & sustainability platforms
 
