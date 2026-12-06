@@ -136,6 +136,7 @@ This list is intended for **compliance officers**, **risk managers**, **auditors
 - [MITRE ATT&CK](https://attack.mitre.org/) - Open framework for understanding adversarial tactics and techniques.
 - [SOC2 FYI](https://www.soc2.fyi/) - Guide comparing available solution for SOC2.
 - [SOC2 reports](https://www.youtube.com/watch?v=jzrn_7vIePM) - Conference on what to expect from SOC2 reports.
+- [VoraPrep Open Rules Index](https://voraprep.com/rules) - Free, ad-free statutory and compliance framework reference (ISO 27001, SOC 2, NIST, COSO, HIPAA, PCI-DSS).
 
 ## Contributing
 
