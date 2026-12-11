@@ -134,6 +134,7 @@ This list is intended for **compliance officers**, **risk managers**, **auditors
 
 - [ISO27001.zip](https://www.iso27001.zip/) - Implementation guide for ISO 27001.
 - [MITRE ATT&CK](https://attack.mitre.org/) - Open framework for understanding adversarial tactics and techniques.
+- [PrivacyCMP](https://privacycmp.com/) - Free Consent Management Platform (CMP) TCO calculator, weekly-synced IAB TCF v2.4 (GVL v3) vendor registry, and EU/EEA GDPR fine benchmarks.
 - [SOC2 FYI](https://www.soc2.fyi/) - Guide comparing available solution for SOC2.
 - [SOC2 reports](https://www.youtube.com/watch?v=jzrn_7vIePM) - Conference on what to expect from SOC2 reports.
 
