@@ -118,6 +118,7 @@ This list is intended for **compliance officers**, **risk managers**, **auditors
 
 ### Security assessment
 
+- [CRAGuard](https://github.com/toxicdreamsnederland/craguard-sbom-mcp) - Deterministic EU CRA CycloneDX 1.6 SBOM, OSV CVE/VEX & RFC 9116 security.txt auditor. ![Open Source](https://img.shields.io/badge/-Open%20Source-1a2029?logo=opensourceinitiative&logoColor=white&labelColor=00dc82)
 - [OpenVAS](https://github.com/greenbone/) - Vulnerability assessment scanner. ![Open Source](https://img.shields.io/badge/-Open%20Source-1a2029?logo=opensourceinitiative&logoColor=white&labelColor=00dc82)
 - [OSSEC](https://github.com/ossec/ossec-hids) - Host-based Intrusion Detection System. ![Open Source](https://img.shields.io/badge/-Open%20Source-1a2029?logo=opensourceinitiative&logoColor=white&labelColor=00dc82)
 - [Trivy](https://github.com/aquasecurity/trivy) - Vulnerability and compliance scanner for containers and infrastructure. ![Open Source](https://img.shields.io/badge/-Open%20Source-1a2029?logo=opensourceinitiative&logoColor=white&labelColor=00dc82)
