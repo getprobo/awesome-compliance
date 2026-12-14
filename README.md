@@ -104,6 +104,7 @@ This list is intended for **compliance officers**, **risk managers**, **auditors
 
 - [AuditBoard](https://www.auditboard.com/) - Audit, risk and compliance management platform.
 - [Archer](https://www.archerirm.com/) - RSA's GRC platform.
+- [GRCompliance](https://github.com/Sectutor/GRCompliance-Core) - Open-source, self-hosted GRC platform for ISO 27001, NIS2 and SOC 2: risk register, controls, policies and audits.
 - [Hyperproof](https://hyperproof.io/) - Compliance operations platform with automated workflows.
 - [LogicGate](https://www.logicgate.com/) - Risk Cloud platform.
 - [MetricStream](https://www.metricstream.com/) - GRC Cloud platform.
