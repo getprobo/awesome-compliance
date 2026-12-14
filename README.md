@@ -132,6 +132,7 @@ This list is intended for **compliance officers**, **risk managers**, **auditors
 
 ### Content
 
+- [EU Compliance Templates](https://github.com/Qann-Team/eu-compliance-templates) - Open-source (MIT) bilingual EN/NL starter templates (Markdown + CSV) for ISO 27001, ISO 42001, EU AI Act, NIS2, DORA, GDPR, and EU EPR / PPWR.
 - [ISO27001.zip](https://www.iso27001.zip/) - Implementation guide for ISO 27001.
 - [MITRE ATT&CK](https://attack.mitre.org/) - Open framework for understanding adversarial tactics and techniques.
 - [SOC2 FYI](https://www.soc2.fyi/) - Guide comparing available solution for SOC2.
