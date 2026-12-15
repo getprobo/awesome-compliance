@@ -111,6 +111,7 @@ This list is intended for **compliance officers**, **risk managers**, **auditors
 - [OneTrust](https://www.onetrust.com/) - Privacy & GRC platform.
 - [ServiceNow GRC](https://www.servicenow.com/products/governance-risk-and-compliance.html) - Enterprise GRC platform.
 - [TrustCloud](https://www.trustcloud.ai/) - GRC automation.
+- [Yousecops-IGA-PAM-Toolkit](https://github.com/Y0C3F/Yousecops-IGA-PAM-Toolkit) - Bilingual (FR/EN) client-side IGA/PAM consultant toolkit: 53-question multi-client scoping, effort estimator, RACI & waves Kanban, Go-Live checklist, and vendor comparator.
 
 ### Risk & compliance management
 
