@@ -86,6 +86,7 @@ This list is intended for **compliance officers**, **risk managers**, **auditors
 - [Sprinto](https://sprinto.com/) - Compliance automation for SOC 2, ISO 27001.
 - [Scrut](https://www.scrut.io/) - Compliane automation for security frameworks.
 - [Thoropass](https://www.thoropass.com/) - Compliance automation and audit management.
+- [TrustSheet](https://github.com/mightypi0301-netizen/trustsheet) - Local-first security questionnaire drafter (Node.js CLI + offline browser workbench) with provenance citations.
 - [Tugboat Logic](https://tugboatlogic.com/) - Security assurance platform for SOC 2, ISO 27001.
 - [Vanta](https://www.vanta.com/) - Automated security monitoring and SOC 2, ISO 27001, HIPAA compliance.
 
