@@ -77,6 +77,7 @@ This list is intended for **compliance officers**, **risk managers**, **auditors
 
 ### Compliance automation
 
+- [AU Compliance MCP](https://github.com/jeremy665/au-compliance-mcp) - Open-source MIT MCP server and deterministic rule engine for Australian Privacy Act APP 1.7-1.9 automated decision-making checks, ATO Mod-89 ABN/GST invoice verification, and Australian AI governance datasets ([docs](https://theaiconsultancy.com.au/mcp-server/)). ![Open Source](https://img.shields.io/badge/-Open%20Source-1a2029?logo=opensourceinitiative&logoColor=white&labelColor=00dc82)
 - [Drata](https://drata.com/) - Security compliance automation for SOC 2, ISO 27001, PCI DSS.
 - [Fortinet](https://www.fortinet.com/) - Security compliance automation platform.
 - [HIPAA One](https://www.hipaaone.com/) - HIPAA compliance for healthcare businesses.
