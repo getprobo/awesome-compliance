@@ -132,6 +132,7 @@ This list is intended for **compliance officers**, **risk managers**, **auditors
 
 ### Content
 
+- [Cost of SOC 2](https://costofsoc2.com/) - Independent, deterministic Year 1 and Year 2 SOC 2 compliance cost calculator and 2-year TCO comparison benchmark across platforms, CPA tiers, and pentests.
 - [ISO27001.zip](https://www.iso27001.zip/) - Implementation guide for ISO 27001.
 - [MITRE ATT&CK](https://attack.mitre.org/) - Open framework for understanding adversarial tactics and techniques.
 - [SOC2 FYI](https://www.soc2.fyi/) - Guide comparing available solution for SOC2.
