@@ -78,6 +78,7 @@ This list is intended for **compliance officers**, **risk managers**, **auditors
 ### Compliance automation
 
 - [Drata](https://drata.com/) - Security compliance automation for SOC 2, ISO 27001, PCI DSS.
+- [EAA WCAG Action](https://github.com/limbslayer5/eaa-wcag-action) - Zero-dependency CLI and GitHub Action for European Accessibility Act (EAA), WCAG 2.2 AA, EU AI Act Art. 50, and Consent Mode v2 checks. ![Open Source](https://img.shields.io/badge/-Open%20Source-1a2029?logo=opensourceinitiative&logoColor=white&labelColor=00dc82)
 - [Fortinet](https://www.fortinet.com/) - Security compliance automation platform.
 - [HIPAA One](https://www.hipaaone.com/) - HIPAA compliance for healthcare businesses.
 - [Oneleet](https://oneleet.com/) - End-to-end security compliance automation for SOC 2, ISO 27001, and more.
