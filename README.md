@@ -98,6 +98,7 @@ This list is intended for **compliance officers**, **risk managers**, **auditors
 - [Novisto](https://novisto.com/) - ESG data management.
 - [Proof](https://proof.io/) - ESG data management.
 - [Sametrica](https://sametrica.com/) - ESG data collection.
+- [TitanCraft EU CBAM Calculator](https://yieldpulse.top/tools/eu-cbam-carbon-border-calculator) - Free, 100% client-side browser calculator for EU CBAM carbon border compliance estimates with zero uploads or sign-up.
 - [Workiva](https://www.persefoni.com/partners/workiva) - Financial and ESG reporting platform.
 
 ### GRC
