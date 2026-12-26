@@ -93,6 +93,7 @@ This list is intended for **compliance officers**, **risk managers**, **auditors
 
 - [Benchmark ESG](https://www.benchmarkdigital.com/) - ESG performance management.
 - [Diligent ESG](https://www.diligent.com/solutions/esg/) - ESG and board governance.
+- [EUDR Express Enterprise](https://mb-global-marketplace-commercial.pages.dev/) - Geospatial due diligence desktop suite for EU Deforestation Regulation (EUDR), CAR SIRGAS2000-to-WGS84 reprojection, and TRACES NT evidence workflows.
 - [Locus Technologies](https://locustec.com/) - ESG reporting and EHS compliance.
 - [Novata](https://novata.com/) - ESG solution.
 - [Novisto](https://novisto.com/) - ESG data management.
