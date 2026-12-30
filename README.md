@@ -77,6 +77,7 @@ This list is intended for **compliance officers**, **risk managers**, **auditors
 
 ### Compliance automation
 
+- [DORA Guard](https://dora.secretpiiguard.com/) - Stateless EU DORA Register of Information (ITS 2024/2956) 15-table validator and EBA DPM 4.0 xBRL-CSV packager.
 - [Drata](https://drata.com/) - Security compliance automation for SOC 2, ISO 27001, PCI DSS.
 - [Fortinet](https://www.fortinet.com/) - Security compliance automation platform.
 - [HIPAA One](https://www.hipaaone.com/) - HIPAA compliance for healthcare businesses.
