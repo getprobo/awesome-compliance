@@ -98,6 +98,7 @@ This list is intended for **compliance officers**, **risk managers**, **auditors
 - [Novisto](https://novisto.com/) - ESG data management.
 - [Proof](https://proof.io/) - ESG data management.
 - [Sametrica](https://sametrica.com/) - ESG data collection.
+- [TareLedger](https://tareledger.crisplo.com/) - Browser-local EU PPWR & EPR packaging weight ledger (Germany LUCID, France CITEO, EU-27) and 24-language Annex VIII DoC generator for e-commerce.
 - [Workiva](https://www.persefoni.com/partners/workiva) - Financial and ESG reporting platform.
 
 ### GRC
