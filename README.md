@@ -136,6 +136,7 @@ This list is intended for **compliance officers**, **risk managers**, **auditors
 - [MITRE ATT&CK](https://attack.mitre.org/) - Open framework for understanding adversarial tactics and techniques.
 - [SOC2 FYI](https://www.soc2.fyi/) - Guide comparing available solution for SOC2.
 - [SOC2 reports](https://www.youtube.com/watch?v=jzrn_7vIePM) - Conference on what to expect from SOC2 reports.
+- [ISO 27001 Confluence Compliance Kit](https://github.com/benjaminsamson0210/iso27001-confluence-compliance-kit) - Open-source ISO 27001 Clause 7.5 document control checklists, metadata taxonomy, and Confluence audit-pack templates.
 
 ## Contributing
 
