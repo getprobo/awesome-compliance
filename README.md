@@ -92,6 +92,7 @@ This list is intended for **compliance officers**, **risk managers**, **auditors
 ### ESG & sustainability platforms
 
 - [Benchmark ESG](https://www.benchmarkdigital.com/) - ESG performance management.
+- [China-EU Compliance Checklist](https://github.com/dloptimber-cmd/china-eu-compliance-checklist) - MIT-licensed operational checklists and bilingual factory data templates for EU/UK CBAM emissions, PPWR packaging, and 2027 EU Battery Passport workflows.
 - [Diligent ESG](https://www.diligent.com/solutions/esg/) - ESG and board governance.
 - [Locus Technologies](https://locustec.com/) - ESG reporting and EHS compliance.
 - [Novata](https://novata.com/) - ESG solution.
