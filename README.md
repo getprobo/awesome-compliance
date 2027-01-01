@@ -77,10 +77,14 @@ This list is intended for **compliance officers**, **risk managers**, **auditors
 
 ### Compliance automation
 
+- [carf-xml](https://github.com/everlasting-data-labs/carf-xml) - Local-first OECD CARF v2.0, EU DAC8, and EU DAC7 AEOI XML validator, CSV-to-XML converter CLI, and GitHub Action. ![Open Source](https://img.shields.io/badge/-Open%20Source-1a2029?logo=opensourceinitiative&logoColor=white&labelColor=00dc82)
+- [dora-roi-xbrl](https://github.com/everlasting-data-labs/dora-roi-xbrl) - Zero-dependency EBA DPM 4.0 EU DORA Register of Information (RoI) xBRL-CSV validator CLI. ![Open Source](https://img.shields.io/badge/-Open%20Source-1a2029?logo=opensourceinitiative&logoColor=white&labelColor=00dc82)
 - [Drata](https://drata.com/) - Security compliance automation for SOC 2, ISO 27001, PCI DSS.
 - [Fortinet](https://www.fortinet.com/) - Security compliance automation platform.
 - [HIPAA One](https://www.hipaaone.com/) - HIPAA compliance for healthcare businesses.
+- [matdecl-xml](https://github.com/everlasting-data-labs/matdecl-xml) - Zero-dependency, XXE-safe IPC-1752A/B and IEC 62474 material declaration XML parser and RoHS 3 / REACH SVHC / EU PFAS compliance screener CLI. ![Open Source](https://img.shields.io/badge/-Open%20Source-1a2029?logo=opensourceinitiative&logoColor=white&labelColor=00dc82)
 - [Oneleet](https://oneleet.com/) - End-to-end security compliance automation for SOC 2, ISO 27001, and more.
+- [pci643-guard](https://github.com/everlasting-data-labs/pci643-guard) - Zero-dependency PCI-DSS v4.0.1 Requirement 6.4.3 and 11.6.1 payment-page script and HTTP header integrity CLI and GitHub Action. ![Open Source](https://img.shields.io/badge/-Open%20Source-1a2029?logo=opensourceinitiative&logoColor=white&labelColor=00dc82)
 - [Probo](https://github.com/getprobo/probo) - Compliance automation platform for SOC 2, ISO 27001 & more. ![Open Source](https://img.shields.io/badge/-Open%20Source-1a2029?logo=opensourceinitiative&logoColor=white&labelColor=00dc82)
 - [Secureframe](https://secureframe.com/) - Automated security compliance for SOC 2, ISO 27001, HIPAA.
 - [Sprinto](https://sprinto.com/) - Compliance automation for SOC 2, ISO 27001.
