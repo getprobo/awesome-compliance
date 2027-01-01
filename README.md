@@ -112,6 +112,10 @@ This list is intended for **compliance officers**, **risk managers**, **auditors
 - [ServiceNow GRC](https://www.servicenow.com/products/governance-risk-and-compliance.html) - Enterprise GRC platform.
 - [TrustCloud](https://www.trustcloud.ai/) - GRC automation.
 
+### Consent management
+
+- [Consentoak](https://consentoak.com/) - Cookie consent banner, cookie scanning and consent records (Merevaik Grupp OÜ).
+
 ### Risk & compliance management
 
 - [GRR Rapid Response](https://github.com/google/grr) - Open-source incident response framework by Google. ![Open Source](https://img.shields.io/badge/-Open%20Source-1a2029?logo=opensourceinitiative&logoColor=white&labelColor=00dc82)
