@@ -115,6 +115,7 @@ This list is intended for **compliance officers**, **risk managers**, **auditors
 ### Risk & compliance management
 
 - [GRR Rapid Response](https://github.com/google/grr) - Open-source incident response framework by Google. ![Open Source](https://img.shields.io/badge/-Open%20Source-1a2029?logo=opensourceinitiative&logoColor=white&labelColor=00dc82)
+- [secuveri](https://secuveri.com/) - Swiss identity verification and KYC/AML API with document checks, selfie liveness and sanctions/PEP screening, hosted in the EU.
 
 ### Security assessment
 
